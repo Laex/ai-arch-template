@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "clean-arch-ai"
+version = "0.1.0"
+description = "AI System Skeleton based on Clean Architecture"
+authors = ["Student <student@example.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pydantic = "^2.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
